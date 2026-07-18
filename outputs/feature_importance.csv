@@ -1,0 +1,16 @@
+feature,importance
+transmission_Manual,0.15679277
+max_power_bhp,0.12060044
+car_age,0.109608084
+engine_cc,0.10342962
+fuel_Diesel,0.06725031
+owner_First Owner,0.054006655
+transmission_Automatic,0.04898898
+brand_grouped_Toyota,0.048153583
+brand_grouped_Tata,0.04206655
+brand_grouped_Chevrolet,0.02417499
+fuel_Petrol,0.023629371
+brand_grouped_Mahindra,0.022984872
+brand_grouped_Maruti,0.02013616
+seats,0.014904186
+brand_grouped_Mercedes-Benz,0.014378864
